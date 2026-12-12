@@ -426,3 +426,5 @@ FodyWeavers.xsd
 #*.lscache
 
 .env
+
+.claude/settings.local.json
