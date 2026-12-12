@@ -1,0 +1,9 @@
+# Run the published image. No other files and no settings needed:
+#   docker compose up -d
+# Then open http://localhost:18080
+services:
+  api:
+    image: ghcr.io/vhlk-null/blackfrost-api:0.1
+    ports:
+      - "18080:8080"
+    restart: unless-stopped

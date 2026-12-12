@@ -1,0 +1,6 @@
+# Developer only: Compose merges this file automatically and adds a build from source.
+# Do not send this file to someone who only wants to run the published image.
+services:
+  api:
+    build:
+      context: ./src/Blackfrost.Api
